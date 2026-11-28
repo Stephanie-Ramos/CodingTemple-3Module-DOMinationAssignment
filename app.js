@@ -101,8 +101,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Show Score
   function showScore() {
-    quizContainer.style.display = "none";
-    scoreContainer.style.display = "block";
+    quizContainer.classList.add("hidden");
+    scoreContainer.classList.remove("hidden");
+
     scoreText.textContent = `${score} / ${quizData.length}`;
   }
 
@@ -111,8 +112,8 @@ document.addEventListener("DOMContentLoaded", () => {
     currentQuestionIndex = 0;
     score = 0;
 
-    scoreContainer.style.display = "none";
-    quizContainer.style.display = "block";
+    scoreContainer.classList.add("hidden");
+    quizContainer.classList.remove("hidden");
 
     loadQuestion();
   });
