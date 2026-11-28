@@ -1,109 +1,140 @@
 # JavaScript Fundamentals Quiz
 
-A simple interactive quiz application built using **HTML**, **CSS**, and **JavaScript**. This project tests basic JavaScript knowledge through multiple-choice questions and provides a final score at the end.
+An interactive quiz application built using **HTML5, CSS3, and JavaScript**. This project tests foundational JavaScript knowledge through multiple-choice questions, provides immediate feedback, tracks scores, and displays final results.
+
+**[🚀 Live Demo – JavaScript Fundamentals Quiz](https://stephanie-ramos.github.io/CodingTemple-3Module-DOMinationAssignment/)**
 
 ---
+
+## 📸 Project Preview
+![JavaScript Fundamentals Quiz Preview](/images/quiz-preview.png)
 
 ## 📁 Project Structure
 
-```
+```text
 .
 ├── index.html     # Main HTML structure
-├── style.css      # Styling for the quiz UI
+├── style.css      # Styling and responsive layout
 └── app.js         # Quiz logic and interactivity
 ```
 
----
-
 ## 🚀 Features
 
-* Multiple-choice quiz questions
-* Immediate feedback (correct/incorrect answers highlighted)
-* Score tracking
-* Final score display
-* Restart quiz functionality
-* Responsive and centered layout
+- Multiple-choice JavaScript quiz questions
+- Dynamically generated answer options
+- Immediate visual feedback for correct and incorrect answers
+- Automatic score tracking
+- Final score display
+- Restart quiz functionality
+- Responsive and centered user interface
 
----
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Application structure and content |
+| CSS3 | Styling, layout, and visual feedback |
+| JavaScript (ES6+) | Quiz logic, DOM manipulation, and event handling |
 
 ## 🧩 How It Works
 
 ### 1. HTML (`index.html`)
 
-* Defines the structure of the quiz
-* Contains:
+Defines the structure of the application, including:
 
-  * Quiz container (`#quiz-container`)
-  * Question display (`#question`)
-  * Answer options (`#options`)
-  * Next button (`#next`)
-  * Score container (`#score-container`)
-  * Links to external CSS and JavaScript files
-
----
+- Quiz container (`#quiz-container`)
+- Question display (`#question`)
+- Answer options (`#options`)
+- Next question button (`#next`)
+- Score container (`#score-container`)
+- Restart button (`#restart`)
 
 ### 2. CSS (`style.css`)
 
-* Provides styling and layout for the app
-* Key features:
+Controls the application's appearance and layout.
 
-  * Centered quiz card using Flexbox
-  * Button styling and hover effects
-  * Visual feedback:
+Key styling features include:
 
-    * `.correct` → green
-    * `.wrong` → red
-  * `.hidden` class to toggle visibility
-
----
+- Flexbox layout for centering the quiz
+- Button styling and hover effects
+- `.correct` class for green answer feedback
+- `.wrong` class for red answer feedback
+- `.hidden` class for toggling element visibility
+- Responsive layout adjustments
 
 ### 3. JavaScript (`app.js`)
 
-Handles all quiz functionality:
+Manages the application's functionality and user interactions.
 
-#### Core Logic:
+**Core functionality:**
+- Dynamically loads quiz questions and answer options
+- Handles answer selection and validation
+- Provides immediate visual feedback
+- Tracks the user's score
+- Advances through the questions
+- Displays final results
+- Resets the quiz for another attempt
 
-* Loads questions dynamically
-* Handles answer selection
-* Tracks score
-* Moves to next question
-* Displays final results
+**Key functions:**
 
-#### Key Functions:
+| Function | Description |
+|---|---|
+| `loadQuestion()` | Displays the current question and answer options |
+| `selectOption(index)` | Evaluates the selected answer and updates feedback |
+| `showScore()` | Displays the user's final score |
 
-* `loadQuestion()` → Displays current question and options
-* `selectOption(index)` → Handles answer selection and feedback
-* `showScore()` → Displays final score
-* Event listeners for:
+Event listeners handle the Next Question and Restart buttons.
 
-  * Next button
-  * Restart button
+## 📊 Quiz Data Structure
 
----
+Quiz questions are stored in a JavaScript array of objects:
 
-## 📊 Quiz Data
-
-The quiz includes predefined questions stored in an array:
-
-```js
+```javascript
 const quizData = [
   {
-    question: "...",
-    options: ["...", "..."],
+    question: "Example JavaScript question?",
+    options: ["Option A", "Option B", "Option C", "Option D"],
     answer: 0
   }
 ];
 ```
 
-* `question`: The question text
-* `options`: Array of possible answers
-* `answer`: Index of the correct option
+Each question object contains:
 
----
+- `question`: The question displayed to the user.
+- `options`: An array containing multiple-choice answers.
+- `answer`: The zero-based index of the correct answer.
 
-## 🔄 Future Improvements
+## ⚙️ Installation and Setup
 
-* Timer for each question
-* Progress bar
-* Save high scores (localStorage)
-* Mobile optimization improvements
+1. Clone the repository:
+
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd YOUR_PROJECT_DIRECTORY
+   ```
+
+3. Open `index.html` in your browser.
+
+No additional dependencies or API keys are required.
+
+## 🌐 Deployment
+
+This project is deployed using **GitHub Pages**, making the quiz accessible through a public live website.
+
+**Live Application:**  
+https://stephanie-ramos.github.io/CodingTemple-3Module-DOMinationAssignment/
+
+## 🔮 Future Improvements
+
+- Integrate an external API to dynamically retrieve quiz questions.
+- Add a timer for each question.
+- Implement a quiz progress bar.
+- Save high scores using `localStorage`.
+- Expand the question bank with additional JavaScript topics.
+- Improve mobile accessibility and keyboard navigation.
