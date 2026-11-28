@@ -73,9 +73,9 @@ document.addEventListener("DOMContentLoaded", () => {
     // Highlight answers
     buttons.forEach((btn, index) => {
       if (index === correctIndex) {
-        btn.style.backgroundColor = "green";
+        btn.classList.add("correct");
       } else if (index === selectedIndex) {
-        btn.style.backgroundColor = "red";
+        btn.classList.add("wrong");
       }
     });
 
