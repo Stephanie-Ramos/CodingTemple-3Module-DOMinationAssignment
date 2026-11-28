@@ -43,6 +43,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Load Question
   function loadQuestion() {
+    questionContainer.focus();
     nextButton.disabled = true;
     optionsContainer.innerHTML = "";
 
